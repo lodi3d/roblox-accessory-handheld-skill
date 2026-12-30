@@ -1,0 +1,18 @@
+{
+  "errorsAfterMove": [
+    0,
+    1.1175870895385742e-07,
+    2.384185791015625e-07
+  ],
+  "initialError": 3.3717478231665154e-07,
+  "joint": "RightGrip",
+  "jointType": "Weld",
+  "mode": "Studio server",
+  "part": "RightHand",
+  "previewError": 3.3717478231665154e-07,
+  "rejectedOffset": true,
+  "rig": "R15",
+  "slot": "RightGripAttachment",
+  "triangles": 4896,
+  "version": "0.751.0.7511608"
+}
