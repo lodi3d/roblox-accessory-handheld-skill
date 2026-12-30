@@ -1,0 +1,21 @@
+{
+  "triangles": 4896,
+  "xyz": [
+    0.9376477003097534,
+    1.8799999952316284,
+    0.9444751143455505
+  ],
+  "bounds_center": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "top_vertices": 64,
+  "candidate_grip_xyz": [
+    0.08657728735093716,
+    0.47114944264425734,
+    0.005414027761097785
+  ],
+  "fitted_lift_studs": 0.8857609521712038,
+  "assumptions": "Top loop, +Y up, centered handle and 1.88 stud target height."
+}

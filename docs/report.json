@@ -1,0 +1,16 @@
+{
+  "negativeControl": {
+    "aligned": true,
+    "centered": false,
+    "heightRatio": 0,
+    "offset": 6.943876996956533e-6,
+    "ok": false
+  },
+  "sample": {
+    "aligned": true,
+    "centered": true,
+    "heightRatio": 0.4710002597233946,
+    "offset": 0.000010952343473036308,
+    "ok": true
+  }
+}
