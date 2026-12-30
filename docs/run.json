@@ -1,0 +1,17 @@
+{
+  "generation_prompt": "Single portable fantasy camp lantern, thick arched round brass carrying loop above a compact glowing pumpkin orange glass cylinder, midnight navy metal base and roof. Clean chunky stylized video game prop, sturdy handle attached on both ends, small portable handheld object. Upright with handle above the light, no hand, no ground or pedestal, no words.",
+  "tasks": [
+    {
+      "task_type": "text_to_model",
+      "model_version": "v3.5-20261108",
+      "status": "success",
+      "create_time": "2026-12-30T19:13:39.196Z",
+      "finish_time": "2026-12-30T19:15:21.019Z",
+      "family": "hd",
+      "texture": true,
+      "texture_quality": "standard",
+      "pbr": true,
+      "face_limit": 5000
+    }
+  ]
+}
