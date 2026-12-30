@@ -25,7 +25,7 @@ Use the [official setup instructions](https://github.com/Tripo-Developer/Tripo-S
 
 ## Run
 
-1. Read [the generation prompt](docs/run.json). Start with `examples/FieldLantern.glb`, or use `tripo_generate_model` for an approved new mesh and export a GLB.
+1. Read [the generation prompt](docs/run.json). Start with `examples/FieldLantern.glb`, or use `tripo_text_to_model` for an approved new mesh and export a GLB.
 2. Check the axes and dimensions. Run `lune run tests/run.luau` to validate the bundled module. A passing fixture cannot validate a replacement model automatically.
 3. Follow the two Command Bar blocks in [the README](README.md) on a disposable R15 rig. Select exactly one MeshPart and check `RightHand.RightGripAttachment` first.
 4. Review the hand, loop and glass from two angles. Remove the preview. Never publish, upload or save into an existing place without explicit instruction.

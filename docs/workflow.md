@@ -10,7 +10,7 @@ Write a 60-word generation prompt for a one-piece camping lantern, no hand. Leav
 
 ## Generate or reuse
 
-Try the [included GLB](../examples/FieldLantern.glb) first. For a new mesh, use the [setup request](../README.md) in a compatible agent. With confirmed access and credit approval, use `tripo_generate_model`, poll for success and export a textured GLB. The [original prompt and settings](run.json) are available. Center the bounds at the object origin. Apply rotation and scale. The file uses +Y up and the loop is at the top.
+Try the [included GLB](../examples/FieldLantern.glb) first. For a new mesh, use the [setup request](../README.md) in a compatible agent. With confirmed access and credit approval, use `tripo_text_to_model`, poll for success and export a textured GLB. The [original prompt and settings](run.json) are available. Center the bounds at the object origin. Apply rotation and scale. The file uses +Y up and the loop is at the top.
 
 ## Run a reversible preview
 
