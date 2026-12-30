@@ -29,6 +29,10 @@ To test equip behavior, remove the preview. Build a **fresh** item on a test ser
 [Roblox Tool reference](https://create.roblox.com/docs/reference/engine/classes/Tool) · [Studio CLI](https://create.roblox.com/docs/studio/cli)
 
 
+### Local R15 check
+
+For a server-side example, run [the R15 test](results.md#check-a-running-r15-rig). It starts with an empty baseplate and a new R15 humanoid. The preview is removed before equipping the lantern. Check the hand and the tool handle for a direct grip joint. Matching a position in Edit mode is only a preview. The server moves only the root so an unattached child cannot pass just by being inside the model.
+
 ## Using the task skill
 
 Download this repository, or clone it into a new directory.

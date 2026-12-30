@@ -29,6 +29,7 @@ Use the [official setup instructions](https://github.com/Tripo-Developer/Tripo-S
 2. Check the axes and dimensions. Run `lune run tests/run.luau` to validate the bundled module. A passing fixture cannot validate a replacement model automatically.
 3. Follow the two Command Bar blocks in [the README](README.md) on a disposable R15 rig. Select exactly one MeshPart and check `RightHand.RightGripAttachment` first.
 4. Review the hand, loop and glass from two angles. Remove the preview. Never publish, upload or save into an existing place without explicit instruction.
+5. For a local equip check, follow the [optional Studio server test](docs/results.md#check-a-running-r15-rig) on a fresh R15 humanoid. Report the engine-created joint and maximum RightGripAttachment error after root movement. Distinguish the generated rig from a specific player avatar.
 
 For a cloud call, check the live schema and the user's entitlement. Explain the files leaving the device, the estimated credits, and any uncertain charges. Confirm permission before uploading, spending credits or starting additional variants. Use a unique idempotency key per write intent and persist the task ID privately. After a timeout look up the original request or task before retrying. Wait for success using `tripo_get_model_task` with backoff. Retrieve the selected model ID from the completed task. Export with `tripo_export_model` and retrieve the file through `tripo_get_model_export`. Keep signed URLs and grants private.
 
